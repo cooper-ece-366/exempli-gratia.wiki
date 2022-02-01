@@ -1,0 +1,29 @@
+# Business Outcomes
+## User Requirements
+
+* (UR-1) App for an novice investor who would like to keep track of her financial asset portfolio, e.g., stocks, bonds, and other investments
+* (UR-2) The investor will be able to understand the progress in value of the assets over time
+* (UR-3) Based upon the performance, the investor would be able understand some basic technical analyses on these investments, e.g., 200 day moving average, Bollinger Bands, RSSI, etc
+* ...
+
+## System Requirements
+* (SR-1) The investor will use the app via a web or mobile browser
+
+# User Profiles (Role)
+* The investor
+* The system administrator
+
+# Functional Requirements
+* (FR-1) Requirement: From UR-1, the user will enter a list of instruments/assets as well as the quantity, purchase price, and purchase date.
+** (FR-1-A) Assumption(s): The instruments are publicly available in the United States.
+
+# Non-Functional Requirements
+
+# Use Cases
+* (UC-1): From FR-1, the user will go to the address https://BORSA.com, choose sign-up to create their account and register.
+** Assumption(s): The domain name is selected, owned, and configured for this app's use.
+
+# User Stories <AGILE BACKLOG>
+* (US-1): From UC-1, purchase the domain name
+* (US-2): From UC-1, configure domain name into the cloud provider of choice (See UC-?)
+
