@@ -23,6 +23,7 @@
 # Use Cases
 * (UC-1): From FR-1, the user will go to the address https://BORSA.com, choose sign-up to create their account and register.
 ** Assumption(s): The domain name is selected, owned, and configured for this app's use.
+** [Link to definition page](https://github.com/cooper-ece-366/exempli-gratia/wiki/(US-1):-Purchase-the-domain-name)
 
 # User Stories <AGILE BACKLOG>
 * (US-1): From UC-1, purchase the domain name
