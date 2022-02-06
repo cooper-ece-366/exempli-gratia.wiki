@@ -2,6 +2,8 @@
 # Business Outcomes
 ## User Requirements
 
+![](../image/Project\ Borsa\ -\ General\ Use\ Case\ Diagram.drawio.png)
+
 _in no particular order_
 
 * (UR-1) App for an novice investor who would like to keep track of her financial asset portfolio, e.g., stocks, bonds, and other investments
