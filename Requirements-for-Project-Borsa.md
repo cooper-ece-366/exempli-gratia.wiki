@@ -37,8 +37,8 @@ _in no particular order_
 * (FR-5) Requirement: Based on FR-1, implement an algorithm that finds similar investment choices based on the field of interest of the user. <br>
 ** (FR-5-A) Assumption(s): The market information is available for searching and ranking for recommendations. <br> 
 * (FR-6) Requirement: Based on UR-8, certain types of analysis will be implemented based on the asset data in the past. <br>
-* (FR-7) Requirement: From UR-9, the user will be able to sign in using their google account <br>
-** (FR-7-A) Assumption(s): The user will have a preexisting Google account that they have access to <br>
+* (FR-7) Requirement: From UR-9, the user will be able to sign in using their google account. <br>
+** (FR-7-A) Assumption(s): The user will have a preexisting Google account that they have access to. <br>
 
 
 # Non-Functional Requirements
@@ -51,7 +51,7 @@ _in no particular order_
 * (UC-3) The user can maneuver to the news recommendation page of the app and be informed about current market movements related to the user's assets. <br>
 * (UC-4) From FR-4, the user can get the recommendations of assets similar to what they own/monitor, which can be helpful for future investment. <br>
 * (UC-5) From FR-6, the user can request data analysis on certain assets and receive assessment reports for further investment. <br>
-* (UC-6) From FR-7, the user can sign-in/sign-up for their account on any browser using their Google account
+* (UC-6) From FR-7, the user can sign-in/sign-up for their account on any browser using their Google account. <br>
 
 # User Stories <AGILE BACKLOG> <br>
 * (US-1): From UC-1, purchase the domain name <br>
@@ -61,6 +61,6 @@ _in no particular order_
 * (US-5) From UC-3, scrap news from different sources to present news recommendations. <br>
 * (US-6) From UC-4, collect the market information and sort them based on the types/fields. <br>
 * (US-7) From UC-4, develop an algorithm that ranks the assets and makes recommendations based on the user asset portfolio. <br>
-* (US-8) From UC-6, use the Google Sign-in api and set up front end routing capabilities for the login process <br>
+* (US-8) From UC-6, use the Google Sign-in api and set up front end routing capabilities for the login process. <br>
 
 
