@@ -2,7 +2,7 @@
 # Business Outcomes
 ## User Requirements
 
-![](../image/Project\ Borsa\ -\ General\ Use\ Case\ Diagram.drawio.png)
+[[/images/Project\ Borsa\ -\ General\ Use\ Case\ Diagram.drawio.png[Borsa General Use Case Diagram]]
 
 _in no particular order_
 
