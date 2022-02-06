@@ -13,7 +13,7 @@ _in no particular order_
 * (UR-5) Scrap news related to the user's financial assets to provide information and insight about the market.
 * (UR-6) The user will be presented with strategy recommendations on whether to buy, sell, or hold a stock. 
 * (UR-7) Based on the individual asset portfolio, the user will see recommended stock/bond/investment choices.
-* (UR-8)
+* (UR-8) The investor will be able to perform ad hoc analysis and receive reports of the outcome.
 * (UR-9)
 * (UR-10)
 * (UR-11)
@@ -36,6 +36,7 @@ _in no particular order_
 * (FR-4) Requirement: From UR-4, the financial asset prices will be appended to the database at the end of each trading day. <br>
 * (FR-5) Requirement: Based on FR-1, implement an algorithm that finds similar investment choices based on the field of interest of the user. <br>
 ** (FR-5-A) Assumption(s): The market information is available for searching and ranking for recommendations. <br> 
+* (FR-6) Requirement: Based on UR-8, certain types of analysis will be implemented based on the asset data in the past. <br>
 
 # Non-Functional Requirements
 
@@ -46,6 +47,7 @@ _in no particular order_
 * (UC-2): From FR-2, the user will be presented with analyst ratings on the stock and an overall strategy recommendation. <br>
 * (UC-3) The user can maneuver to the news recommendation page of the app and be informed about current market movements related to the user's assets. <br>
 * (UC-4) From FR-4, the user can get the recommendations of assets similar to what they own/monitor, which can be helpful for future investment. <br>
+* (UC-5) From FR-6, the user can request data analysis on certain assets and receive assessment reports for further investment. <br>
 
 # User Stories <AGILE BACKLOG> <br>
 * (US-1): From UC-1, purchase the domain name <br>
