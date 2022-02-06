@@ -22,6 +22,7 @@ _in no particular order_
 
 ## System Requirements
 * (SR-1) The investor will use the app via a web or mobile browser
+* (SR-2) Historical asset prices will be stored in a database
 
 # User Profiles (Role)
 * The investor
@@ -32,6 +33,7 @@ _in no particular order_
 ** (FR-1-A) Assumption(s): The instruments are publicly available in the United States.
 * (FR-2) Requirement: From UR-6, the user will select stocks to follow and receive strategy advice on. Utilizes list from FR-1. 
 * (FR-3) Requirement: Requirement from FR-1. Need the list of instruments/assets the user is interested in.
+* (FR-4) Requirement: From UR-4, the financial asset prices will be appended to the database at the end of each trading day
 
 # Non-Functional Requirements
 
