@@ -1,10 +1,21 @@
 [< back to wiki top <](https://github.com/cooper-ece-366/exempli-gratia/wiki)
 # Business Outcomes
 ## User Requirements
-
+<br>
+_in no particular order_
+<br>
 * (UR-1) App for an novice investor who would like to keep track of her financial asset portfolio, e.g., stocks, bonds, and other investments
 * (UR-2) The investor will be able to understand the progress in value of the assets over time
 * (UR-3) Based upon the performance, the investor would be able understand some basic technical analyses on these investments, e.g., 200 day moving average, Bollinger Bands, RSSI, etc
+* (UR-4) Financial assets prices will be uploaded at the end of each trading day as csv files and/or accessed directly via API at the end of each trading day. Therefore, the data will only be current to the close prices at the last trading day.
+* (UR-5)
+* (UR-6)
+* (UR-7)
+* (UR-8)
+* (UR-9)
+* (UR-10)
+* (UR-11)
+* (UR-12)
 * ...
 
 ## System Requirements
