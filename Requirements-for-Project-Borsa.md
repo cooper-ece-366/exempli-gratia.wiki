@@ -31,7 +31,7 @@ _in no particular order_
 * (FR-1) Requirement: From UR-1, the user will enter a list of instruments/assets as well as the quantity, purchase price, and purchase date.
 ** (FR-1-A) Assumption(s): The instruments are publicly available in the United States.
 * (FR-2) Requirement: From UR-6, the user will select stocks to follow and receive strategy advice on. Utilizes list from FR-1. 
-
+* (FR-3) Requirement: Requirement from FR-1. Need the list of instruments/assets the user is interested in.
 
 # Non-Functional Requirements
 
@@ -40,9 +40,11 @@ _in no particular order_
 ** Assumption(s): The domain name is selected, owned, and configured for this app's use. <br>
 ** [Link to definition page](https://github.com/cooper-ece-366/exempli-gratia/wiki/(US-1):-Purchase-the-domain-name) <be>
 * (UC-2): From FR-2, the user will be presented with analyst ratings on the stock and an overall strategy recommendation. <br>
+* (UC-3) The user can maneuver to the news recommendation page of the app and be informed about current market movements related to the user's assets.
 
 # User Stories <AGILE BACKLOG> <br>
 * (US-1): From UC-1, purchase the domain name <br>
 * (US-2): From UC-1, configure domain name into the cloud provider of choice (See UC-?) <br>
 * (US-3): From UC-2, implement a CSV source or an API for stock analyst rating data (examples: Yahoo Finance, Algoseek, etc). 
 * (US-4): From UC-2, mine different stock rating data sources to create an overall strategy recommendation. 
+* (US-5) From UC-3, scrap news from different sources to present news recommendations. 
