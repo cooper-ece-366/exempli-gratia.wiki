@@ -29,13 +29,13 @@ _in no particular order_
 * The system administrator
 
 # Functional Requirements
-* (FR-1) Requirement: From UR-1, the user will enter a list of instruments/assets as well as the quantity, purchase price, and purchase date.
-** (FR-1-A) Assumption(s): The instruments are publicly available in the United States.
-* (FR-2) Requirement: From UR-6, the user will select stocks to follow and receive strategy advice on. Utilizes list from FR-1. 
-* (FR-3) Requirement: Requirement from FR-1. Need the list of instruments/assets the user is interested in.
-* (FR-4) Requirement: From UR-4, the financial asset prices will be appended to the database at the end of each trading day
-* (FR-5) Requirement: Based on FR-1, implement an algorithm that finds similar investment choices based on the field of interest of the user.
-** (FR-5-A) Assumption(s): The market information is available for searching and ranking for recommendations. 
+* (FR-1) Requirement: From UR-1, the user will enter a list of instruments/assets as well as the quantity, purchase price, and purchase date. <br>
+** (FR-1-A) Assumption(s): The instruments are publicly available in the United States. <br>
+* (FR-2) Requirement: From UR-6, the user will select stocks to follow and receive strategy advice on. Utilizes list from FR-1. <br>
+* (FR-3) Requirement: Requirement from FR-1. Need the list of instruments/assets the user is interested in. <br>
+* (FR-4) Requirement: From UR-4, the financial asset prices will be appended to the database at the end of each trading day. <br>
+* (FR-5) Requirement: Based on FR-1, implement an algorithm that finds similar investment choices based on the field of interest of the user. <br>
+** (FR-5-A) Assumption(s): The market information is available for searching and ranking for recommendations. <br> 
 
 # Non-Functional Requirements
 
@@ -54,7 +54,7 @@ _in no particular order_
 * (US-4): From UC-2, mine different stock rating data sources to create an overall strategy recommendation. <br>
 * (US-5) From UC-3, scrap news from different sources to present news recommendations. <br>
 * (US-6) From UC-4, collect the market information and sort them based on the types/fields. <br>
-* (US-7) Develop an algorithm that ranks the assets and makes recommendations based on the user asset portfolio. <br>
+* (US-7) From UC-4, develop an algorithm that ranks the assets and makes recommendations based on the user asset portfolio. <br>
 
 
 
