@@ -12,7 +12,7 @@ _in no particular order_
 * (UR-4) Financial assets prices will be uploaded at the end of each trading day as csv files and/or accessed directly via API at the end of each trading day. Therefore, the data will only be current to the close prices at the last trading day.
 * (UR-5) Scrap news related to the user's financial assets to provide information and insight about the market.
 * (UR-6) The user will be presented with strategy recommendations on whether to buy, sell, or hold a stock. 
-* (UR-7)
+* (UR-7) Based on the individual asset portfolio, the user will see recommended stock/bond/investment choices.
 * (UR-8)
 * (UR-9)
 * (UR-10)
@@ -34,6 +34,8 @@ _in no particular order_
 * (FR-2) Requirement: From UR-6, the user will select stocks to follow and receive strategy advice on. Utilizes list from FR-1. 
 * (FR-3) Requirement: Requirement from FR-1. Need the list of instruments/assets the user is interested in.
 * (FR-4) Requirement: From UR-4, the financial asset prices will be appended to the database at the end of each trading day
+* (FR-5) Requirement: Based on FR-1, implement an algorithm that finds similar investment choices based on the field of interest of the user.
+** (FR-5-A) Assumption(s): The market information is available for searching and ranking for recommendations. 
 
 # Non-Functional Requirements
 
@@ -42,11 +44,17 @@ _in no particular order_
 ** Assumption(s): The domain name is selected, owned, and configured for this app's use. <br>
 ** [Link to definition page](https://github.com/cooper-ece-366/exempli-gratia/wiki/(US-1):-Purchase-the-domain-name) <be>
 * (UC-2): From FR-2, the user will be presented with analyst ratings on the stock and an overall strategy recommendation. <br>
-* (UC-3) The user can maneuver to the news recommendation page of the app and be informed about current market movements related to the user's assets.
+* (UC-3) The user can maneuver to the news recommendation page of the app and be informed about current market movements related to the user's assets. <br>
+* (UC-4) From FR-4, the user can get the recommendations of assets similar to what they own/monitor, which can be helpful for future investment. <br>
 
 # User Stories <AGILE BACKLOG> <br>
 * (US-1): From UC-1, purchase the domain name <br>
 * (US-2): From UC-1, configure domain name into the cloud provider of choice (See UC-?) <br>
-* (US-3): From UC-2, implement a CSV source or an API for stock analyst rating data (examples: Yahoo Finance, Algoseek, etc). 
-* (US-4): From UC-2, mine different stock rating data sources to create an overall strategy recommendation. 
-* (US-5) From UC-3, scrap news from different sources to present news recommendations. 
+* (US-3): From UC-2, implement a CSV source or an API for stock analyst rating data (examples: Yahoo Finance, Algoseek, etc). <br>
+* (US-4): From UC-2, mine different stock rating data sources to create an overall strategy recommendation. <br>
+* (US-5) From UC-3, scrap news from different sources to present news recommendations. <br>
+* (US-6) From UC-4, collect the market information and sort them based on the types/fields. <br>
+* (US-7) Develop an algorithm that ranks the assets and makes recommendations based on the user asset portfolio. <br>
+
+
+
