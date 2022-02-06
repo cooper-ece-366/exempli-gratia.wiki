@@ -11,7 +11,7 @@ _in no particular order_
 * (UR-3) Based upon the performance, the investor would be able understand some basic technical analyses on these investments, e.g., 200 day moving average, Bollinger Bands, RSSI, etc
 * (UR-4) Financial assets prices will be uploaded at the end of each trading day as csv files and/or accessed directly via API at the end of each trading day. Therefore, the data will only be current to the close prices at the last trading day.
 * (UR-5) Scrap news related to the user's financial assets to provide information and insight about the market.
-* (UR-6)
+* (UR-6) The user will be presented with strategy recommendations on whether to buy, sell, or hold a stock. 
 * (UR-7)
 * (UR-8)
 * (UR-9)
@@ -30,15 +30,19 @@ _in no particular order_
 # Functional Requirements
 * (FR-1) Requirement: From UR-1, the user will enter a list of instruments/assets as well as the quantity, purchase price, and purchase date.
 ** (FR-1-A) Assumption(s): The instruments are publicly available in the United States.
+* (FR-2) Requirement: From UR-6, the user will select stocks to follow and receive strategy advice on. Utilizes list from FR-1. 
+
 
 # Non-Functional Requirements
 
 # Use Cases
 * (UC-1): From FR-1, the user will go to the address https://BORSA.com, choose sign-up to create their account and register. <br>
 ** Assumption(s): The domain name is selected, owned, and configured for this app's use. <br>
-** [Link to definition page](https://github.com/cooper-ece-366/exempli-gratia/wiki/(US-1):-Purchase-the-domain-name) <br>
+** [Link to definition page](https://github.com/cooper-ece-366/exempli-gratia/wiki/(US-1):-Purchase-the-domain-name) <be>
+* (UC-2): From FR-2, the user will be presented with analyst ratings on the stock and an overall strategy recommendation. <br>
 
 # User Stories <AGILE BACKLOG> <br>
 * (US-1): From UC-1, purchase the domain name <br>
 * (US-2): From UC-1, configure domain name into the cloud provider of choice (See UC-?) <br>
-
+* (US-3): From UC-2, implement a CSV source or an API for stock analyst rating data (examples: Yahoo Finance, Algoseek, etc). 
+* (US-4): From UC-2, mine different stock rating data sources to create an overall strategy recommendation. 
