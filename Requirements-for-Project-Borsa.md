@@ -22,6 +22,7 @@ _in no particular order_
 * (UR-14) The user will be able to track an investment they are interested in before investing in it.
 * (UR-15) The user, based on analysis, will have a projected growth of their portfolio as well as the growth of specific key stocks.
 * (UR-16) The user will be able to share articles they find on the app or their portfolio to social media and/or various messaging applications.
+* (UR-17) The user will be notified via email when a drastic change to their portfolio occurs  
 * ...
 
 ## System Requirements
@@ -51,6 +52,7 @@ _in no particular order_
 * (FR-13) Requirement: From UR-15, sophisticated contemporary methodology will be utilized to produce the necessary projections. Examples include quantitative finance principles and algorithms.
 * (FR-14) Requirement: From UR-16, a share button will be next to each article and the user's portfolio to allow them to share whatever they want to various platforms.
 * (FR-15) Requirement: From UR-15, a checkbox will be added to a given investment which will allow the user to make the investment a paper trade.
+* (FR-16) Requirement: From UR-17. Assumptions: The email address noreply.projectborsa@gmail.com is available and linked to the application
 
 
 # Non-Functional Requirements
@@ -68,6 +70,7 @@ _in no particular order_
 * (UC-8) From FR-12, the user will be able to click some stock/cryptocurrency and see news/analysis specific to the asset. <br>
 * (UC-9) From FR-13, the application for stock projections will be the last item to be completed.
 * (UC-10) From FR-14, the user will be able to click on the share button and various social media and messaging applications will be shown and the user can choose whichever one they like to share to.
+* (UC-11) From FR-16 When a change in the portfolio is drastic the user will get an email from noreply.projectborsa@gmail.com to notify them
 
 # User Stories <AGILE BACKLOG> <br>
 * (US-1): From UC-1, purchase the domain name <br>
@@ -84,4 +87,4 @@ _in no particular order_
 * (US-12): From UC-2, use clustering method to predict likely performance of stocks (e.g. spike and slab method). <br>
 * (US-13): From UC-8, users can rate the articles and the system can recommend articles based on popularity and relevance. <br>
 * (US-14): From UC-9 users will be able to look at the diagrams of the stock projections to affirm that they match their desired risk/return tolerance.
- 
+* (US-15): From UC-11 Implement a watcher that for all accounts with a certain change in value since last update to notify the user's email about the change.  
