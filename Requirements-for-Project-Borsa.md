@@ -15,7 +15,7 @@ _in no particular order_
 * (UR-7) Based on the individual asset portfolio, the user will see recommended stock/bond/investment choices.
 * (UR-8) The investor will be able to perform ad hoc analysis and receive reports of the outcome.
 * (UR-9) The user will be able to securely sign onto their account using a form of verification.
-* (UR-10)
+* (UR-10) The user will be able to search for investment opportunities by category (e.g. autonomous vehicles, blockchain)
 * (UR-11)
 * (UR-12)
 * ...
@@ -39,6 +39,7 @@ _in no particular order_
 * (FR-6) Requirement: Based on UR-8, certain types of analysis will be implemented based on the asset data in the past. <br>
 * (FR-7) Requirement: From UR-9, the user will be able to sign in using their google account. <br>
 ** (FR-7-A) Assumption(s): The user will have a preexisting Google account that they have access to. <br>
+* (FR-8) From UR-10, market information is available for searching and ranking by category and recommendation. Takes care of (FR-5-A) <br>
 
 
 # Non-Functional Requirements
@@ -58,9 +59,10 @@ _in no particular order_
 * (US-2): From UC-1, configure domain name into the cloud provider of choice (See UC-?) <br>
 * (US-3): From UC-2, implement a CSV source or an API for stock analyst rating data (examples: Yahoo Finance, Algoseek, etc). <br>
 * (US-4): From UC-2, mine different stock rating data sources to create an overall strategy recommendation. <br>
-* (US-5) From UC-3, scrap news from different sources to present news recommendations. <br>
-* (US-6) From UC-4, collect the market information and sort them based on the types/fields. <br>
-* (US-7) From UC-4, develop an algorithm that ranks the assets and makes recommendations based on the user asset portfolio. <br>
-* (US-8) From UC-6, use the Google Sign-in api and set up front end routing capabilities for the login process. <br>
+* (US-5): From UC-3, scrap news from different sources to present news recommendations. <br>
+* (US-6): From UC-4, collect the market information and sort them based on the types/fields. <br>
+* (US-7): From UC-4, develop an algorithm that ranks the assets and makes recommendations based on the user asset portfolio. <br>
+* (US-8): From UC-6, use the Google Sign-in api and set up front end routing capabilities for the login process. <br>
+* (US-9): From FR-8, build a filtering tool for searching by category or keyword. <br>
 
 
