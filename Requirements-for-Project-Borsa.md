@@ -21,6 +21,7 @@ _in no particular order_
 * (UR-13) The user will have access to news and articles written by financial experts to inform user about different industries and stocks.
 * (UR-14) The user will be able to track an investment they are interested in before investing in it.
 * (UR-15) The user, based on analysis, will have a projected growth of their portfolio as well as the growth of specific key stocks.
+* (UR-16) The user will be able to share articles they find on the app or their portfolio to social media and/or various messaging applications.
 * ...
 
 ## System Requirements
@@ -48,6 +49,7 @@ _in no particular order_
 * (FR-11) Requirement: From UR-12, a collective view will be available to the user to view multiple portfolios at the same time and compare different assets between sub accounts. <br>
 * (FR-12) Requirement: From UR-13, a list of popular articles will be shown on the same page as the portfolio to allow user to see any major headlines. The user will have the option to then see news specific industries/stocks. <br>
 * (FR-13) Requirement: From UR-14, sophisticated contemporary methodology will be utilized to produce the necessary projections. Examples include quantitative finance principles and algorithms.
+* (FR-14) Requirement: From UR-16, a share button will be next to each article and the user's portfolio to allow them to share whatever they want to various platforms.
 
 
 # Non-Functional Requirements
@@ -64,6 +66,7 @@ _in no particular order_
 * (UC-7) From FR-8, the user can search and browse various investment opportunities available, and will have the option to sort by relevance, category, and recommendations based on previous assets. <br>
 * (UC-8) From FR-12, the user will be able to click some stock/cryptocurrency and see news/analysis specific to the asset. <br>
 * (UC-9) From FR-13, the application for stock projections will be the last item to be completed.
+* (UC-10) From FR-14, the user will be able to click on the share button and various social media and messaging applications will be shown and the user can choose whichever one they like to share to.
 
 # User Stories <AGILE BACKLOG> <br>
 * (US-1): From UC-1, purchase the domain name <br>
@@ -79,4 +82,5 @@ _in no particular order_
 * (US-11): From UC-4, cluster stocks to understand degrees of similarity and give recommendations with a machine learning method. <br>
 * (US-12): From UC-2, use clustering method to predict likely performance of stocks (e.g. spike and slab method). <br>
 * (US-13): From UC-8, users can rate the articles and the system can recommend articles based on popularity and relevance. <br>
-* (US-14): From UC-9 users will be able to look at the diagrams of the stock projections to affirm that they match their desired risk/return tolerance. 
+* (US-14): From UC-9 users will be able to look at the diagrams of the stock projections to affirm that they match their desired risk/return tolerance.
+ 
