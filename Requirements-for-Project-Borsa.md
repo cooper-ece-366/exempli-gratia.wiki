@@ -19,6 +19,7 @@ _in no particular order_
 * (UR-11) The user can change displays and dashboard widgets via settings (e.g. font size, color scheme, charts, colorblind support) 
 * (UR-12) The user will be able to open multiple trading accounts, such as subaccounts, to divide their portfolio.
 * (UR-13) The user will have access to news and articles written by financial experts to inform user about different industries and stocks.
+* (UR-14) The user will be able to divide the application up into many screens in order to be able to view it from multiple different monitors.
 * ...
 
 ## System Requirements
