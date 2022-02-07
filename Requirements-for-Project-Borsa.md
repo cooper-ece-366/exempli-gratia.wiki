@@ -17,7 +17,8 @@ _in no particular order_
 * (UR-9) The user will be able to securely sign onto their account using a form of verification.
 * (UR-10) The user will be able to search for investment opportunities by category (e.g. electric vehicles, blockchain)
 * (UR-11) The user can change displays and dashboard widgets via settings (e.g. font size, color scheme, charts, colorblind support) 
-* (UR-12)
+* (UR-12) The user will be able to open multiple trading accounts, such as subaccounts, to divide their portfolio.
+* (UR-13) 
 * ...
 
 ## System Requirements
@@ -41,6 +42,8 @@ _in no particular order_
 ** (FR-7-A) Assumption(s): The user will have a preexisting Google account that they have access to. <br>
 * (FR-8) Requirement: From UR-10, the user will be able to complete keyword queries to sort and categorize available investments, ranked by category and recommendation. <br>
 * (FR-9) Requirement: From UR-11, the user can access a settings menu to edit the app's display characteristics. <br>
+* (FR-10) Requirement: From UR-12, the user can view a dropdown list of their different portfolios. <br>
+
 
 
 # Non-Functional Requirements
