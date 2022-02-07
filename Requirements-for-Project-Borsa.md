@@ -48,8 +48,9 @@ _in no particular order_
 * (FR-10) Requirement: From UR-12, the user can view a dropdown list of their different portfolios. <br>
 * (FR-11) Requirement: From UR-12, a collective view will be available to the user to view multiple portfolios at the same time and compare different assets between sub accounts. <br>
 * (FR-12) Requirement: From UR-13, a list of popular articles will be shown on the same page as the portfolio to allow user to see any major headlines. The user will have the option to then see news specific industries/stocks. <br>
-* (FR-13) Requirement: From UR-14, sophisticated contemporary methodology will be utilized to produce the necessary projections. Examples include quantitative finance principles and algorithms.
+* (FR-13) Requirement: From UR-15, sophisticated contemporary methodology will be utilized to produce the necessary projections. Examples include quantitative finance principles and algorithms.
 * (FR-14) Requirement: From UR-16, a share button will be next to each article and the user's portfolio to allow them to share whatever they want to various platforms.
+* (FR-15) Requirement: From UR-15, a checkbox will be added to a given investment which will allow the user to make the investment a paper trade.
 
 
 # Non-Functional Requirements
