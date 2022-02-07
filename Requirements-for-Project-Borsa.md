@@ -43,6 +43,7 @@ _in no particular order_
 * (FR-8) Requirement: From UR-10, the user will be able to complete keyword queries to sort and categorize available investments, ranked by category and recommendation. <br>
 * (FR-9) Requirement: From UR-11, the user can access a settings menu to edit the app's display characteristics. <br>
 * (FR-10) Requirement: From UR-12, the user can view a dropdown list of their different portfolios. <br>
+* (FR-11) Requirement: From UR-12, a collective view will be available to the user to view multiple portfolios at the same time and compare different assets between sub accounts. <br>
 
 
 
@@ -57,6 +58,7 @@ _in no particular order_
 * (UC-4) From FR-4, the user can get the recommendations of assets similar to what they own/monitor, which can be helpful for future investment. <br>
 * (UC-5) From FR-6, the user can request data analysis on certain assets and receive assessment reports for further investment. <br>
 * (UC-6) From FR-7, the user can sign-in/sign-up for their account on any browser using their Google account. <br>
+* (UC-7) From FR-8, the user can search and browse various investment opportunities available, and will have the option to sort by relevance, category, and recommendations based on previous assets. <br>
 
 
 # User Stories <AGILE BACKLOG> <br>
