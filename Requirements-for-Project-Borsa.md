@@ -53,7 +53,7 @@ _in no particular order_
 * (FR-14) Requirement: From UR-16, a share button will be next to each article and the user's portfolio to allow them to share whatever they want to various platforms.
 * (FR-15) Requirement: From UR-15, a checkbox will be added to a given investment which will allow the user to make the investment a paper trade.
 * (FR-16) Requirement: From UR-17. Assumptions: The email address noreply.projectborsa@gmail.com is available and linked to the application
-
+* (FR-17) Requirement: From UR-14, when the user finds a product that they are interested in, they will be able to indicate it by pressing the track button.
 
 # Non-Functional Requirements
 
