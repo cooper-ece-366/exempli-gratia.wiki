@@ -23,7 +23,7 @@ _in no particular order_
 * (UR-15) The user, based on analysis, will have a projected growth of their portfolio as well as the growth of specific key stocks.
 * (UR-16) The user will be able to share articles they find on the app or their portfolio to social media and/or various messaging applications.
 * (UR-17) The user will be notified via email when a drastic change to their portfolio occurs  
-* ...
+* (UR-18) The user will be able to download and read SEC forms 
 
 ## System Requirements
 * (SR-1) The investor will use the app via a web or mobile browser
