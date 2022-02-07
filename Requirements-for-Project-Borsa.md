@@ -67,5 +67,6 @@ _in no particular order_
 * (US-8): From UC-6, use the Google Sign-in API and set up front end routing capabilities for the login process. <br>
 * (US-9): From FR-8, build a filtering tool for searching by category or keyword. <br>
 * (US-10): From FR-9, implement dashboard GUI, css packages. <br> 
-
+* (US-11): From UC-4, cluster stocks to understand degrees of similarity and give recommendations with a machine learning method. <br>
+* (US-12): From UC-2, use clustering method to predict likely performance of stocks (e.g. spike and slab method). <br>
 
