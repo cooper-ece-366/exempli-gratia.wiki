@@ -16,7 +16,7 @@ _in no particular order_
 * (UR-8) The investor will be able to perform ad hoc analysis and receive reports of the outcome.
 * (UR-9) The user will be able to securely sign onto their account using a form of verification.
 * (UR-10) The user will be able to search for investment opportunities by category (e.g. electric vehicles, blockchain)
-* (UR-11)
+* (UR-11) The user can customize displays and dashboard widgets (e.g. font size, color scheme, charts, colorblind support) 
 * (UR-12)
 * ...
 
@@ -39,7 +39,8 @@ _in no particular order_
 * (FR-6) Requirement: Based on UR-8, certain types of analysis will be implemented based on the asset data in the past. <br>
 * (FR-7) Requirement: From UR-9, the user will be able to sign in using their Google account. <br>
 ** (FR-7-A) Assumption(s): The user will have a preexisting Google account that they have access to. <br>
-* (FR-8) From UR-10, the user will be able to complete keyword queries to sort and categorize available investments, ranked by category and recommendation. <br>
+* (FR-8) Requirement: From UR-10, the user will be able to complete keyword queries to sort and categorize available investments, ranked by category and recommendation. <br>
+* (FR-9) Requirement: From UR-11, the user can access a settings menu to edit the app's display characteristics. <br>
 
 
 # Non-Functional Requirements
@@ -54,6 +55,7 @@ _in no particular order_
 * (UC-5) From FR-6, the user can request data analysis on certain assets and receive assessment reports for further investment. <br>
 * (UC-6) From FR-7, the user can sign-in/sign-up for their account on any browser using their Google account. <br>
 
+
 # User Stories <AGILE BACKLOG> <br>
 * (US-1): From UC-1, purchase the domain name <br>
 * (US-2): From UC-1, configure domain name into the cloud provider of choice (See UC-?) <br>
@@ -64,5 +66,6 @@ _in no particular order_
 * (US-7): From UC-4, develop an algorithm that ranks the assets and makes recommendations based on the user asset portfolio. <br>
 * (US-8): From UC-6, use the Google Sign-in API and set up front end routing capabilities for the login process. <br>
 * (US-9): From FR-8, build a filtering tool for searching by category or keyword. <br>
+* (US-10): From FR-9, implement dashboard GUI, css packages. <br> 
 
 
