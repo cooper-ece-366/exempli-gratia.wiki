@@ -20,6 +20,7 @@ _in no particular order_
 * (UR-12) The user will be able to open multiple trading accounts, such as subaccounts, to divide their portfolio.
 * (UR-13) The user will have access to news and articles written by financial experts to inform user about different industries and stocks.
 * (UR-14) The user will be able to track an investment they are interested in before investing in it.
+* (UR-15) The user, based on analysis, will have a projected growth of their portfolio as well as the growth of specific key stocks.
 * ...
 
 ## System Requirements
@@ -46,7 +47,7 @@ _in no particular order_
 * (FR-10) Requirement: From UR-12, the user can view a dropdown list of their different portfolios. <br>
 * (FR-11) Requirement: From UR-12, a collective view will be available to the user to view multiple portfolios at the same time and compare different assets between sub accounts. <br>
 * (FR-12) Requirement: From UR-13, a list of popular articles will be shown on the same page as the portfolio to allow user to see any major headlines. The user will have the option to then see news specific industries/stocks. <br>
-
+* (FR-13) Requirement: From UR-14, sophisticated contemporary methodology will be utilized to produce the necessary projections. Examples include quantitative finance principles and algorithms.
 
 
 # Non-Functional Requirements
@@ -62,7 +63,7 @@ _in no particular order_
 * (UC-6) From FR-7, the user can sign-in/sign-up for their account on any browser using their Google account. <br>
 * (UC-7) From FR-8, the user can search and browse various investment opportunities available, and will have the option to sort by relevance, category, and recommendations based on previous assets. <br>
 * (UC-8) From FR-12, the user will be able to click some stock/cryptocurrency and see news/analysis specific to the asset. <br>
-
+* (UC-9) From FR-13, the application for stock projections will be the last item to be completed.
 
 # User Stories <AGILE BACKLOG> <br>
 * (US-1): From UC-1, purchase the domain name <br>
@@ -78,4 +79,4 @@ _in no particular order_
 * (US-11): From UC-4, cluster stocks to understand degrees of similarity and give recommendations with a machine learning method. <br>
 * (US-12): From UC-2, use clustering method to predict likely performance of stocks (e.g. spike and slab method). <br>
 * (US-13): From UC-8, users can rate the articles and the system can recommend articles based on popularity and relevance. <br>
-
+* (US-14): From UC-9 users will be able to look at the diagrams of the stock projections to affirm that they match their desired risk/return tolerance. 
