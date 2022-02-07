@@ -16,7 +16,7 @@ _in no particular order_
 * (UR-8) The investor will be able to perform ad hoc analysis and receive reports of the outcome.
 * (UR-9) The user will be able to securely sign onto their account using a form of verification.
 * (UR-10) The user will be able to search for investment opportunities by category (e.g. electric vehicles, blockchain)
-* (UR-11) The user can customize displays and dashboard widgets (e.g. font size, color scheme, charts, colorblind support) 
+* (UR-11) The user can change displays and dashboard widgets via settings (e.g. font size, color scheme, charts, colorblind support) 
 * (UR-12)
 * ...
 
