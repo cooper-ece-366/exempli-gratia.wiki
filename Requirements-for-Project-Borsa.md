@@ -35,6 +35,10 @@ _in no particular order_
 * (SR-3) Application will support document based information on stock prices, bond prices, etc 
 * (SR-4) Stock prices, bond prices, commodity prices, currency prices, and SEC forms will all be optionally obtained through automated API calls as well
 * (SR-5) Have API endpoint for uploading CSV files and specifying file type (stock,bond,....)
+* (SR-6) Database service (mySQL, postgreSQL, CSV etc.)
+* (SR-7) Exposed functions for API i/f interface
+* (SR-8) Database backup
+
 
 
 # User Profiles (Role)
@@ -66,6 +70,10 @@ _in no particular order_
 * (FR-19) Requirement: From SR-4, implement the usage of any possible APIs for easier retrieval of data 
 * (FR-20) Requirement: From SR-4, implement APIs that support the retrieval of non-numerical documents
 * (FR-21) Requirement: Maintain a backup archive of the previous data used to help maintain a temporal view of prices
+* (FR-22) Requirement: Have daily stocks prices available 
+* (FR-23) Ability to upload to and update asset prices in data store
+* (FR-24) Methods for stocks, bonds, commodities, currencies, and SEC forms
+
 
 
 # Non-Functional Requirements
