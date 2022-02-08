@@ -25,10 +25,17 @@ _in no particular order_
 * (UR-16) The user will be able to share articles they find on the app or their portfolio to social media and/or various messaging applications.
 * (UR-17) The user will be notified via email when a drastic change to their portfolio occurs  
 * (UR-18) The user will be able to download and read SEC forms 
+* (UR-19) Ops User will gather all CSV file documents representing asset prices for the Borsa Service and make it available to the Borsa Services.
+* (UR-20) Ops User will generate an API key to securely and automatically upload CSV file documents representing asset prices for the Borsa Service and make it available to the Borsa Services via an API path. 
+
 
 ## System Requirements
 * (SR-1) The investor will use the app via a web or mobile browser
 * (SR-2) Historical asset prices will be stored in a database
+* (SR-3) Application will support document based information on stock prices, bond prices, etc 
+* (SR-4) Stock prices, bond prices, commodity prices, currency prices, and SEC forms will all be optionally obtained through automated API calls as well
+* (SR-5) Have API endpoint for uploading CSV files and specifying file type (stock,bond,....)
+
 
 # User Profiles (Role)
 * The investor
@@ -55,6 +62,11 @@ _in no particular order_
 * (FR-15) Requirement: From UR-15, a checkbox will be added to a given investment which will allow the user to make the investment a paper trade.
 * (FR-16) Requirement: From UR-17. Assumptions: The email address noreply.projectborsa@gmail.com is available and linked to the application
 * (FR-17) Requirement: From UR-14, when the user finds a product that they are interested in, they will be able to indicate it by pressing the track button.
+* (FR-18) Requirement: From SR-3 and SR-5, implement an endpoint to make gathered documents and CSV files available for Borsa service
+* (FR-19) Requirement: From SR-4, implement the usage of any possible APIs for easier retrieval of data 
+* (FR-20) Requirement: From SR-4, implement APIs that support the retrieval of non-numerical documents
+* (FR-21) Requirement: Maintain a backup archive of the previous data used to help maintain a temporal view of prices
+
 
 # Non-Functional Requirements
 
