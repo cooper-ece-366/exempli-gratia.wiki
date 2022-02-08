@@ -73,11 +73,11 @@ _in no particular order_
 * (FR-22) Requirement: Have daily stocks prices available 
 * (FR-23) Ability to upload to and update asset prices in data store
 * (FR-24) Methods for stocks, bonds, commodities, currencies, and SEC forms
-* (FR-25) Requirement: The user provides input to Borsa Website and receives personalized outputs
-** (FR-25-A) Assumption: Borsa Web App processes user input taken from Borsa Website and returns corresponding output for the website to display to the user. 
-* (FR-26) Requirement: The user views information on products they are interested in by accessing the website
-** (FR-26-A) Assumption(s): The information is searchable through keywords
-** (FR-26-B) Assumption(s): Recommended product, or product that may catch the user’s interest will be displayed on the main page for the user
+* (FR-25) Requirement: The user provides input to Borsa Website and receives personalized outputs <br>
+** (FR-25-A) Assumption: Borsa Web App processes user input taken from Borsa Website and returns corresponding output for the website to display to the user. <br>
+* (FR-26) Requirement: The user views information on products they are interested in by accessing the website <br>
+** (FR-26-A) Assumption(s): The information is searchable through keywords <br>
+** (FR-26-B) Assumption(s): Recommended product, or product that may catch the user’s interest will be displayed on the main page for the user <br>
 
 
 
