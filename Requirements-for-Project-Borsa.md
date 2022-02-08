@@ -3,6 +3,7 @@
 ## User Requirements
 
 [[/images/Project_Borsa-General_Use_Case_Diagram.drawio.png|Borsa General Use Case Diagram]]
+[[/images/Project_Borsa_Use_Case_Drill-Down_2.drawio.png|Borsa General Use Case Diagram - Drill Down 2]]
 
 _in no particular order_
 
