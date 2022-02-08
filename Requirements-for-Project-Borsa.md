@@ -113,4 +113,5 @@ _in no particular order_
 * (US-12): From UC-2, use clustering method to predict likely performance of stocks (e.g. spike and slab method). <br>
 * (US-13): From UC-8, users can rate the articles and the system can recommend articles based on popularity and relevance. <br>
 * (US-14): From UC-9 users will be able to look at the diagrams of the stock projections to affirm that they match their desired risk/return tolerance.
-* (US-15): From UC-11 Implement a watcher that for all accounts with a certain change in value since last update to notify the user's email about the change.  
+* (US-15): From UC-11 Implement a watcher that for all accounts with a certain change in value since last update to notify the user's email about the change.
+* [ROB-US-1](https://github.com/cooper-ece-366/exempli-gratia/wiki/Lecture-4---User-Stories-from-Functional-Requirements)
