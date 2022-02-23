@@ -115,3 +115,5 @@ _in no particular order_
 * (US-14): From UC-9 users will be able to look at the diagrams of the stock projections to affirm that they match their desired risk/return tolerance.
 * (US-15): From UC-11 Implement a watcher that for all accounts with a certain change in value since last update to notify the user's email about the change.
 * [ROB-US-1](https://github.com/cooper-ece-366/exempli-gratia/wiki/Lecture-4---User-Stories-from-Functional-Requirements)
+
+Convert each User Story above [here](https://github.com/cooper-ece-366/exempli-gratia/wiki/User-Stories-Template)
