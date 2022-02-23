@@ -16,7 +16,7 @@ Use Case Components involved:
 * web server
 * React app
 ```dif
-+ DONE
++DONE
 ```
 
 
