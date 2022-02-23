@@ -15,6 +15,10 @@ To start with, we will implement a simple React MVC client app served by contain
 Use Case Components involved:
 * web server
 * React app
+```dif
++ DONE
+```
+
 
 # ROB-US-2
 Points: 5
