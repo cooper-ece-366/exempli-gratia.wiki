@@ -15,8 +15,8 @@ To start with, we will implement a simple React MVC client app served by contain
 Use Case Components involved:
 * web server
 * React app
-```dif
-+DONE
+```diff
++ DONE
 ```
 
 
