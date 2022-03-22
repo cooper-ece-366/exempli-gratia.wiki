@@ -82,6 +82,7 @@ _in no particular order_
 
 
 # Non-Functional Requirements
+* NFR-1: Add logout() to social-login subsystem for borsa-service to invalidate the access_token. Right now the accessToken is never invalidate so if a MITM attach gets the bearer token, they can easily log in.
 
 # Use Cases
 * (UC-1): From FR-1, the user will go to the address https://BORSA.com, choose sign-up to create their account and register. <br>
